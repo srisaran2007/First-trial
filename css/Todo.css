@@ -1,0 +1,41 @@
+
+.todo{
+    position: absolute;
+    color: gray;
+}
+.test{
+    position: relative;
+    color: rgb(124, 114, 114);
+    display:inline-block;
+    background-image: url("../images/wp3.jpg");
+    width:400px;
+    height: 200px;
+    margin:10px;
+    background-size: cover;
+    background-position: center;
+    border: 2px solid black;   
+    margin-left: 540px;
+}
+.l1{
+    cursor: pointer;
+}
+.l1:hover{
+    background-color: bisque;
+}
+input[type="text"]:hover{
+    background-color: aquamarine;
+}
+.edit{
+    color: gray;
+    cursor: pointer;
+    background-color: rgb(21, 43, 43);
+}
+.edit:hover{
+    background-color: rgb(127, 227, 242);
+}
+.h1{
+    background-color: rgb(21, 43, 43);
+}
+.h1:hover{
+    background-color: red;
+}

@@ -1,0 +1,18 @@
+h1{
+    color: cyan;
+    position: relative;
+    margin-left: 700px;
+}
+div{
+    background-color: black;
+}
+p{
+    color: forestgreen;
+    font-size: 20px;
+    font-display: swap;
+}
+img{
+    width: 1080px;
+    height: 540px;
+    margin-left: 200px;
+}

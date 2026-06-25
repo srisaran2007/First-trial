@@ -1,0 +1,72 @@
+// Select HTML elements
+let input = document.querySelector("input[type='text']");
+let buttons = document.querySelectorAll("input[type='button']");
+
+let editBtn = buttons[0];
+let removeBtn = buttons[1];
+let submitBtn = buttons[2];
+
+// Create a list to display tasks
+let list = document.createElement("ul");
+document.querySelector(".test").appendChild(list);
+
+// Variable to store selected task
+let selectedTask = null;
+
+
+// Submit button - Add task
+submitBtn.onclick = function () {
+
+    let text = input.value;
+
+    if (text === "") {
+        alert("Enter a task");
+        return;
+    }
+
+    let li = document.createElement("li");
+    li.innerHTML = text;
+
+    // Select task when clicked
+    li.onclick = function () {
+        selectedTask = li;
+        input.value = li.innerHTML;
+    };
+
+    list.appendChild(li);
+
+    // Clear input box
+    input.value = "";
+};
+
+
+// Edit button - Update task
+editBtn.onclick = function () {
+
+    if (selectedTask === null) {
+        alert("Select a task to edit");
+        return;
+    }
+
+    selectedTask.innerHTML = input.value;
+
+    input.value = "";
+
+    selectedTask = null;
+};
+
+
+// Remove button - Delete task
+removeBtn.onclick = function () {
+
+    if (selectedTask === null) {
+        alert("Select a task to remove");
+        return;
+    }
+
+    selectedTask.remove();
+
+    input.value = "";
+
+    selectedTask = null;
+};

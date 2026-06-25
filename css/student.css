@@ -1,0 +1,65 @@
+h1{
+    color: rgb(167, 28, 222);
+    margin-left: 540px;
+    padding-top: 25px;
+    
+}
+.head{
+    position: relative;
+    
+    height: 100px; background-image: url("../images/wp1.jpg");
+
+}
+.studyimg{
+    position:absolute;
+    width: 100px;
+    height: 75px;
+    top:15px;
+    left: 15px;
+    
+}
+.quotes{
+    position:absolute;
+    transform: translate(150px,-60px);
+    font-size: large;
+}
+
+.formclass{
+    position: relative;
+    margin-left: 540px;
+   
+    width: 380px;
+    height: 540px;
+    margin-top: 20px;
+}
+.Name{
+    position: relative;
+    margin-top: 40px;
+    margin-left: 100px;
+}
+.dep{
+    position: relative;
+    
+    margin-left: 62px;
+}
+.year{
+    position: relative;
+    margin-left: 110px;
+}
+.mail{
+    position: relative;
+    margin-left: 103px;
+}
+.sem{
+    position: relative; 
+    margin-left: 80px;
+}
+.file
+{
+    position: relative;
+    margin-left:33px;
+}
+.sub{
+    position: relative;
+    margin-left: 150px;
+}
